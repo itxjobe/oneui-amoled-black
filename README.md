@@ -1,5 +1,7 @@
 # OneUI 8.5 AMOLED Black (no root)
 
+![Status: verified on Galaxy S26 Ultra](https://img.shields.io/badge/status-verified%20on%20S26%20Ultra-orange) ![No root](https://img.shields.io/badge/root-not%20required-brightgreen)
+
 Make a Samsung Galaxy on OneUI 8.5 (Android 16) as close to true AMOLED black
 as is possible without root, and be honest about where the hard ceiling is.
 
@@ -9,6 +11,17 @@ collects the no-root levers that genuinely help, with on-device evidence for
 what works and what does not.
 
 Verified on a Galaxy S26 Ultra (SM-S948U1, OneUI 8.5 / Android 16).
+
+## Screenshots
+
+<!-- TODO: add docs/images/before-after.png (stock OneUI 8.5 dark vs. after) and link it here. -->
+_Before and after screenshots are coming. Until then, [LIMITATIONS.md](LIMITATIONS.md) has the on-device evidence for each lever._
+
+## Status
+
+Verified on one device (Galaxy S26 Ultra, OneUI 8.5). Other Galaxy models on OneUI 8.x should behave
+the same for the scripted settings, but that is not tested here. Both scripts back up the values they
+change and can be reverted.
 
 ## What you get
 
@@ -69,3 +82,7 @@ To undo the scripted settings:
 - A Galaxy device on OneUI 8.5 (most steps also apply to OneUI 8.x)
 - Theme Park (Good Lock module, free from the Galaxy Store)
 - adb on a computer, or any wireless-debugging setup
+
+## Follow along
+
+Maintained by [itxjobe](https://github.com/itxjobe). Updates on [@jobe_io on X](https://x.com/jobe_io).
