@@ -86,3 +86,7 @@ To undo the scripted settings:
 ## Follow along
 
 Maintained by [itxjobe](https://github.com/itxjobe). Updates on [@jobe_io on X](https://x.com/jobe_io).
+
+## License
+
+MIT, see [LICENSE](LICENSE).
