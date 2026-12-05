@@ -12,11 +12,6 @@ what works and what does not.
 
 Verified on a Galaxy S26 Ultra (SM-S948U1, OneUI 8.5 / Android 16).
 
-## Screenshots
-
-<!-- TODO: add docs/images/before-after.png (stock OneUI 8.5 dark vs. after) and link it here. -->
-_Before and after screenshots are coming. Until then, [LIMITATIONS.md](LIMITATIONS.md) has the on-device evidence for each lever._
-
 ## Status
 
 Verified on one device (Galaxy S26 Ultra, OneUI 8.5). Other Galaxy models on OneUI 8.x should behave
